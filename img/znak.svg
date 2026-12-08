@@ -1,0 +1,16 @@
+<svg viewBox="0 0 410 275" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="znak">
+<g id="znak-vector">
+<g id="Group">
+<path id="lico" d="M202 262C257.781 262 303 216.781 303 161C303 105.219 257.781 60 202 60C146.219 60 101 105.219 101 161C101 216.781 146.219 262 202 262Z" fill="#F7A600" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#2B1A12"/>
+<g id="glaza">
+<path id="Vector" d="M145 187C160.333 167 176.667 166.667 194 186" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#2B1A12"/>
+<path id="Vector_2" d="M211 185C227.667 165.667 244.333 165.333 261 184" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#2B1A12"/>
+</g>
+<path id="ulybka" d="M161 216C190.333 238 220.333 236.333 251 211" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="#2B1A12"/>
+<path id="shlyapa" d="M192 18L24 148C144.667 154.667 263.667 148.333 381 129L192 18Z" fill="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#2B1A12"/>
+<path id="krug" d="M195 124C215.435 124 232 107.435 232 87C232 66.5655 215.435 50 195 50C174.565 50 158 66.5655 158 87C158 107.435 174.565 124 195 124Z" fill="#E5281B"/>
+</g>
+</g>
+</g>
+</svg>
